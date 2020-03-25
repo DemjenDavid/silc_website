@@ -2979,6 +2979,20 @@ input[type="button"].btn-block {
     left: auto;
   }
 }
+/* Aligning the names in the middle of the box did not work*/
+.team-main-names {
+  font-size: 30px;
+  padding-top: 1rem;
+  padding-right: 1.75rem;
+  padding-bottom: 1rem;
+  padding-left: 1.75rem;
+  height: 122px;
+  text-align: center;
+  vertical-align: baseline;
+}
+.linkedin-logo {
+  height: 50px;
+}
 
 .dropup .dropdown-menu {
   top: auto;
