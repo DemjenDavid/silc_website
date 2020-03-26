@@ -570,6 +570,9 @@ pre code {
   .container {
     max-width: 720px;
   }
+  #topBanner {
+    height: 400px;
+  }
 }
 
 @media (min-width: 992px) {
@@ -2981,15 +2984,29 @@ input[type="button"].btn-block {
 }
 /* Aligning the names in the middle of the box did not work*/
 .team-main-names {
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
   font-size: 30px;
   padding-top: 1rem;
   padding-right: 1.75rem;
-  padding-bottom: 1rem;
+  /*padding-bottom: 1rem;*/
   padding-left: 1.75rem;
-  height: 122px;
+  height: 100px;
   text-align: center;
   vertical-align: baseline;
 }
+.team-sponsor-names {
+  font-size: 30px;
+  padding-top: 1rem;
+  padding-right: 1.75rem;
+  padding-left: 1.75rem;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  height: 90px;
+}
+
 .linkedin-logo {
   height: 50px;
 }
@@ -7672,6 +7689,11 @@ button.bg-dark:focus {
   padding-bottom: 0.5rem !important;
 }
 
+.pb-2d5,
+.py-2d5 {
+  padding-bottom: 0.75rem !important;
+}
+
 .pl-2,
 .px-2 {
   padding-left: 0.5rem !important;
@@ -9592,6 +9614,12 @@ a.text-dark:hover, a.text-dark:focus {
   line-height: 2rem;
 }
 
+/* Not necessary at it is overriden by the H1 attribute*/
+.page-section-divider {
+  font-size: 3 rem;
+  line-height: 2rem;
+}
+
 @media (min-width: 992px) {
   .page-section .page-section-heading {
     font-size: 3rem;
@@ -9714,12 +9742,12 @@ a.text-dark:hover, a.text-dark:focus {
   padding: 0.8rem;
 }
 #mainLogo {
-  width: 30%;
-  height: 30%;
+  width: 70%;
+  height: 70%;
 }
 #mainLogo.logo-shrink{
-  width: 25%;
-  height: 25%;
+  width: 55%;
+  height: 55%;
 } 
 
 @media (min-width: 992px) {
@@ -9761,6 +9789,27 @@ a.text-dark:hover, a.text-dark:focus {
     height: 25%;
   }
 
+}
+@media (min-width: 768px) and (max-width: 991.9px) {
+  #mainLogo {
+    width: 50%;
+    height: 50%;
+  }
+  #mainLogo.logo-shrink{
+    width: 35%;
+    height: 35%;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767.8px) {
+  #mainLogo {
+    width: 60%;
+    height: 60%;
+  }
+  #mainLogo.logo-shrink{
+    width: 40%;
+    height: 40%;
+  }
 }
 
 .masthead {

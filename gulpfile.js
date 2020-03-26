@@ -121,8 +121,8 @@ function watchFiles() {
 }
 
 // Define complex tasks
-const vendor = gulp.series(clean, modules);
-const build = gulp.series(vendor, gulp.parallel(css, js));
+const vendor = gulp.series(clean, modules);   /// removed css function that turns scss->css
+const build = gulp.series(vendor, gulp.parallel(js));   ///css, js));
 const watch = gulp.series(build, gulp.parallel(watchFiles, browserSync));
 
 // Export tasks
