@@ -50,19 +50,53 @@
 
   <!-- Masthead -->
   <header class="masthead bg-primary text-white " id="home">
+    <div style="background-color: transparent; height: 100px;"></div>
     <div class="container d-flex flex-column" id="topBanner">
+      
       <div class="col-lg-4 ml-auto">
-        <div class="text-right mt-4">
+
+        
+        <!-- <div class="text-right mt-4">
           <h1 class="slogan nav-link display-4 rounded" >Seamless</h1>
           <h1 class="slogan nav-link display-4 rounded" >Secure</h1>
           <h1 class="slogan nav-link display-4 rounded" >Fair</h1>
+        </div> -->
+        
+        <div class="galleryContainer">
+          <div class="slideShowContainer">
+              <div id="playPause" onclick="playPauseSlides()"></div>
+              <!-- <div onclick="plusSlides(-1)" class="nextPrevBtn leftArrow"><span class="arrow arrowLeft"></span></div>
+              <div onclick="plusSlides(1)" class="nextPrevBtn rightArrow"><span class="arrow arrowRight"></span></div> -->
+              <div class="imageHolder ">
+                  <h1 class="slogan display-4 rounded font-weight-bold" >Seamless</h1>
+                  <p> Smaller text smaller text smaller text</p>
+                  <p>  text smaller text smaller text</p>
+                  <p>  text smaller text smaller text</p>
+                  
+              </div>
+              <div class="imageHolder ">
+                <h1 class="slogan  display-4 rounded font-weight-bold" >Secure</h1>
+                <p> Smaller text smaller text smaller text</p>
+                  <p>  text smaller text smaller text</p>
+                  <p>  text smaller text smaller text</p>
+              </div>
+              <div class="imageHolder ">
+                <h1 class="slogan  display-4 rounded font-weight-bold" >Fair</h1>
+                <p> Smaller text smaller text smaller text</p>
+                  <p>  text smaller text smaller text</p>
+                  <p>  text smaller text smaller text</p>
+              </div>
+
+          </div>
+          <div id="dotsContainer"></div>
+          </div>
         </div>
       </div>
     </div>
-    <div class="container d-flex flex-column">
 
+    <div class="container d-flex flex-column">
       <div class="col-lg-4 ml-auto">
-        <!-- Download Button -->
+        <!-- Download Button  -->
         <div class="download-button mt-4">
           <a class="btn btn-xl btn-outline-light" href="https://silc-1989f.web.app/">
             <i style="font-size:40px;vertical-align: sub;" class="fab fa-android mr-3"></i>
@@ -70,18 +104,52 @@
           </a>
         </div>
       </div>
-      
-
-    </div>
+    </div> 
   </header>
 
   <!-- Portfolio Section -->
   <section class="page-section portfolio" id="portfolio">
-    <div style=" height: 600px; display: flex; justify-content: center; align-items: center; font-size: 50px;" class="container text-dark text-center">
+    <div  class="container text-dark">
 
-      
-      <i class="fas fa-smile fa-rotate-180"></i>
-      
+      <!-- <i class="fas fa-smile fa-rotate-180"></i> -->
+      <!--Feature row 1-->
+      <div style=" display: flex; justify-content: center; flex-direction: row;" class="row row py-4"> 
+        <div style=" display: flex; justify-content: center; flex-direction: column;" class="col">
+          <img style="height: 70%; width: 90%;" class="art img rounded-lg"  src="img/gradient.png"  alt="Art placeholder">
+        </div>
+        <div style=" display: flex; justify-content: center; flex-direction: column;"class="col text-right">
+          <h1 class="slogan font-weight-bold display-1 rounded" >Something</h1>
+          <p class="display-5"> Smaller text smaller text</p>
+          <p class="display-5">  text smaller text smaller text</p>
+          <p class="display-5">  text smaller text smaller text</p>
+        </div>
+      </div>
+
+      <!--Feature row 2-->
+      <div style=" display: flex; justify-content: center; flex-direction: row;" class="row row py-4"> 
+        <div style=" display: flex; justify-content: center; flex-direction: column;"class="col text-left">
+          <h1 class=" font-weight-bold display-1 rounded" >Creative</h1>
+          <p class="display-5"> Smaller text smaller text</p>
+          <p class="display-5">  text smaller text smaller text</p>
+          <p class="display-5">  text smaller text smaller text</p>
+        </div>
+        <div style=" display: flex; justify-content: center; flex-direction: column;" class="col">
+          <img style="height: 70%; width: 90%;" class="art img rounded-lg"  src="img/gradient.png"  alt="Art placeholder">
+        </div>
+      </div>
+
+      <!--Feature row 3-->
+      <div style=" display: flex; justify-content: center; flex-direction: row;" class="row py-4"> 
+        <div style=" display: flex; justify-content: center; flex-direction: column;" class="col">
+          <img style="height: 70%; width: 90%;" class="art img rounded-lg"  src="img/gradient.png"  alt="Art placeholder">
+        </div>
+        <div style=" display: flex; justify-content: center; flex-direction: column;"class="col text-right">
+          <h1 class="slogan font-weight-bold display-1 rounded" >Maybe</h1>
+          <p class="display-5"> Smaller text smaller text</p>
+          <p class="display-5">  text smaller text smaller text</p>
+          <p class="display-5">  text smaller text smaller text</p>
+        </div>
+      </div>
 
     </div>
   </section>
@@ -140,16 +208,16 @@
     </div>
   </section>
 
-  <section class="py-2 pt-3 bg-primary text-white mb-0" id="SponsorDivider">
+  <!-- <section class="py-2 pt-3 bg-primary text-white mb-0" id="SponsorDivider">
     <div class="container">
 
-      <!-- About Section Heading -->
+       About Section Heading 
       <h2 class="page-section-divider text-center text-uppercase text-white">Sponsors</h2>
 
     </div>
-  </section>
+  </section> -->
 
-  <section class="page-section bg-white text-dark mb-0">
+  <section class="bg-white text-dark mb-0"> <!--page-sectio-->
     <div class="container d-flex flex-column">
 
       <div class="row">
@@ -157,7 +225,7 @@
         <div class="col text-center pb-4 pt-4">
           <img class="img rounded-circle" src="img/team/martin.png"  alt="Martin profile pic">
           <div class="team-sponsor-names text-center font-weight-bold pt-3 px-2.5 lg-3 rounded ">Martin Mühlmann</div>
-          <div class="text-center font-bold pt-4 pb-2d5 px-5 lg-3 rounded ">Team Manager (CP15)</div>
+          <div class="sponsor-roles text-center font-bold pb-1 px-5 lg-3 rounded ">Team Manager (CP15)</div>
 
           <a class="reference-icons px-1" href="https://connect.altran.de/profile/martin-muhlmann/activity" target="_blank">
             <img class="linkedin-logo "  src="img/team/linkedin_logo.png"  alt="Martin on Linkedin">
@@ -170,7 +238,7 @@
         <div class="col text-center pb-4 pt-4">
           <img class="img rounded-circle" src="img/team/peter.jpg"  alt="Peter profile pic">
           <div class="team-sponsor-names text-center font-weight-bold pt-3 px-2.5 lg-3 rounded ">Peter Fintl</div>
-          <div class="text-center font-bold pt-2 pb-1 px-5 lg-3 rounded ">Director Technology and Innovation,<br> Communication</div>
+          <div class="sponsor-roles text-center font-bold  pb-1 px-5 lg-3 rounded ">Director Technology and Innovation, Communication</div>
           <a class="reference-icons px-1" href="https://connect.altran.de/profile/peter-fintl/activity" target="_blank">
             <img class="linkedin-logo "  src="img/team/linkedin_logo.png"  alt="Peter on Linkedin">
           </a>
@@ -190,14 +258,6 @@
       <!-- Contact Section Heading -->
       <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Contact Us</h2>
 
-      <!-- Icon Divider -->
-      <div class="divider-custom">
-        <div class="divider-custom-line"></div>
-        <div class="divider-custom-icon">
-          <i class="fas fa-star"></i>
-        </div>
-        <div class="divider-custom-line"></div>
-      </div>
 
       <!-- Contact Section Form -->
       <div class="row">
@@ -252,14 +312,15 @@
       <div class="row">
 
         <!-- Footer Location -->
-        <div class="col-lg-4 mb-5 mb-lg-0">
+        <div class="col-lg-4 mb-5 mb-lg-0 m-auto">
           <h4 class="text-uppercase mb-4">Location</h4>
-          <p class="lead mb-0">2215 John Daniel Drive
-            <br>Clark, MO 65243</p>
+          <p class="lead mb-0">Frankfurter Ring 81
+            <br>80807 München, Germany</p>
         </div>
 
         <!-- Footer Social Icons -->
-        <div class="col-lg-4 mb-5 mb-lg-0">
+
+        <!-- <div class="col-lg-4 mb-5 mb-lg-0">
           <h4 class="text-uppercase mb-4">Around the Web</h4>
           <a class="btn btn-outline-light btn-social mx-1" href="#">
             <i class="fab fa-fw fa-facebook-f"></i>
@@ -273,14 +334,15 @@
           <a class="btn btn-outline-light btn-social mx-1" href="#">
             <i class="fab fa-fw fa-dribbble"></i>
           </a>
-        </div>
+        </div> -->
+        
 
         <!-- Footer About Text -->
-        <div class="col-lg-4">
+        <!-- <div class="col-lg-4">
           <h4 class="text-uppercase mb-4">About Freelancer</h4>
           <p class="lead mb-0">Freelance is a free to use, MIT licensed Bootstrap theme created by
             <a href="http://startbootstrap.com">Start Bootstrap</a>.</p>
-        </div>
+        </div> -->
 
       </div>
     </div>
@@ -300,241 +362,6 @@
     </a>
   </div>
 
-  <!-- Portfolio Modals -->
-
-  <!-- Portfolio Modal 1 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-labelledby="portfolioModal1Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Log Cabin</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/cabin.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 2 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-labelledby="portfolioModal2Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Tasty Cake</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/cake.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 3 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-labelledby="portfolioModal3Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Circus Tent</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/circus.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 4 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" role="dialog" aria-labelledby="portfolioModal4Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Controller</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/game.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 5 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" role="dialog" aria-labelledby="portfolioModal5Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Locked Safe</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/safe.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 6 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" role="dialog" aria-labelledby="portfolioModal6Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Submarine</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/submarine.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- Bootstrap core JavaScript -->
   <script src="vendor/jquery/jquery.min.js"></script>
@@ -549,6 +376,10 @@
 
   <!-- Custom scripts for this template -->
   <script src="js/freelancer.js"></script>
+
+
+  <!-- Slider js -->
+  <script src="js/slider.js"></script>
 
 </body>
 
