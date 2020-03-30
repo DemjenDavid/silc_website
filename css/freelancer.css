@@ -10,6 +10,12 @@
  * Copyright 2011-2019 Twitter, Inc.
  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)
  */
+
+
+
+ /*!!!!!!!!!!!!!!!!!!
+  I know the file is really long but you can find everything easily.
+ just look for the elements listed at class= "" from the html */
 :root {
   --blue: #007bff;
   --indigo: #6610f2;
@@ -9997,6 +10003,16 @@ form .row:first-child .floating-label-form-group {
 
 /* Slider data */
 
+@media (min-width:460px) and (max-width: 767.8px) {
+  /* Added extra padding to the text on the slider to make sure
+  it doesnt reach the edges of the screen */
+  .gallery-paragraph {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+
+}
+
 .galleryContainer{
   width: 100%;
   height: 400px;
@@ -10013,7 +10029,7 @@ form .row:first-child .floating-label-form-group {
 }
 .galleryContainer .slideShowContainer{
   width: 100%;
-  height: 90%;
+  height: 200px;
   overflow: hidden;
   /* background-color: gainsboro; */
   position: relative;
@@ -10150,6 +10166,7 @@ form .row:first-child .floating-label-form-group {
   animation-fill-mode:forwards;
   color: white;
 }
+/* This section makes the slider text animation look a little smoother */
 @keyframes moveLeftCurrent {
   from {margin-left: 0;opacity: 1;}
   to {margin-left: -100%;opacity: -1;}
@@ -10212,5 +10229,51 @@ text-art to art-text */
   }
   .switch-text {
   order: 2;
+  }
+}
+
+
+/* Feature section  */
+
+
+.feature-row {
+  /* To make sure both elements in the row are set to the middle of the row */
+  display: flex; 
+  justify-content: center; 
+  flex-direction: row;
+}
+
+.feature-left-text {
+  text-align: left !important;
+}
+
+.feature-textbox {
+  display: flex; 
+  justify-content: center; 
+  flex-direction: column;
+  text-align: right;
+}
+
+.feature-artbox {
+  display: flex; 
+  justify-content: center; 
+  flex-direction: column;
+  align-items: center;
+}
+
+.feature-art {
+  height: 70% !important; 
+  width: 90%;
+}
+
+@media (max-width : 767.8px) {
+  .feature-textbox {
+    display: flex; 
+    justify-content: center; 
+    flex-direction: column;
+    text-align: center;
+  }
+  .feature-left-text {
+    text-align: center !important;
   }
 }

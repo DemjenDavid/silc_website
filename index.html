@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<!-- Original source:
+https://startbootstrap.com/themes/freelancer/ -->
+
+
 <head>
 
   <meta charset="utf-8">
@@ -21,7 +25,8 @@
 </head>
 
 <body id="page-top">
-  
+  <!-- The navbar is fixed and in case the screen size is small the manu button will appear.
+  i wrote a case in the css file for every sceen size, to make the logo big enough on every device -->
   <!-- Navigation -->
   <nav class="navbar navbar-expand-lg bg-white text-uppercase fixed-top" id="mainNav">
     <div class="container ">
@@ -49,47 +54,36 @@
   </nav>
 
   <!-- Masthead -->
+  <!-- I took the slider from this website and customized it : http://www.lohartalk.com/#/watch?v=5YKaBri5uP0 -->
   <header class="masthead bg-primary text-white " id="home">
     <div style="background-color: transparent; height: 100px;"></div>
     <div class="container d-flex flex-column" id="topBanner">
       
       <div class="col-lg-4 ml-auto">
-
-        
-        <!-- <div class="text-right mt-4">
-          <h1 class="slogan nav-link display-4 rounded" >Seamless</h1>
-          <h1 class="slogan nav-link display-4 rounded" >Secure</h1>
-          <h1 class="slogan nav-link display-4 rounded" >Fair</h1>
-        </div> -->
-        
-        <div class="galleryContainer">
+        <div class="galleryContainer" style="display: flex; justify-content: flex-end;flex-direction: column;">
           <div class="slideShowContainer">
               <div id="playPause" onclick="playPauseSlides()"></div>
               <!-- <div onclick="plusSlides(-1)" class="nextPrevBtn leftArrow"><span class="arrow arrowLeft"></span></div>
               <div onclick="plusSlides(1)" class="nextPrevBtn rightArrow"><span class="arrow arrowRight"></span></div> -->
               <div class="imageHolder ">
                   <h1 class="slogan display-4 rounded font-weight-bold" >Seamless</h1>
-                  <p> Smaller text smaller text smaller text</p>
-                  <p>  text smaller text smaller text</p>
-                  <p>  text smaller text smaller text</p>
+                  <p class="slogan gallery-paragraph"> Smaller text smaller text smaller text text smaller text smaller text text smaller text smaller text</p>
                   
               </div>
               <div class="imageHolder ">
                 <h1 class="slogan  display-4 rounded font-weight-bold" >Secure</h1>
-                <p> Smaller text smaller text smaller text</p>
-                  <p>  text smaller text smaller text</p>
-                  <p>  text smaller text smaller text</p>
+                <p class="slogan gallery-paragraph"> Smaller text smaller text smaller text text smaller text smaller text text smaller text smaller text</p>
+
               </div>
               <div class="imageHolder ">
                 <h1 class="slogan  display-4 rounded font-weight-bold" >Fair</h1>
-                <p> Smaller text smaller text smaller text</p>
-                  <p>  text smaller text smaller text</p>
-                  <p>  text smaller text smaller text</p>
+                <p class="slogan gallery-paragraph"> Smaller text smaller text smaller text text smaller text smaller text text smaller text smaller text</p>
+
               </div>
 
-          </div>
-          <div id="dotsContainer"></div>
-          </div>
+            </div>
+            <div id="dotsContainer"></div>
+            </div>
         </div>
       </div>
     </div>
@@ -107,48 +101,45 @@
     </div> 
   </header>
 
-  <!-- Portfolio Section -->
+  <!-- Features Section -->
   <section class="page-section portfolio" id="portfolio">
     <div  class="container text-dark">
 
       <!-- If the headers are too big the menu button will be pushed out of the screen -->
-      <!-- <i class="fas fa-smile fa-rotate-180"></i> -->
       <!--Feature row 1-->
-      <div style=" display: flex; justify-content: center; flex-direction: row;" class="row py-4"> 
-        <div style=" display: flex; justify-content: center; flex-direction: column;" class="col-md-6">
-          <img style="height: 70%; width: 90%;" class="art img rounded-lg"  src="img/gradient.png"  alt="Art placeholder">
+      <div class="feature-row row py-4"> 
+        <div class="feature-artbox col-md-6">
+          <img class="feature-art img rounded-lg"  src="img/gradient.png"  alt="Art placeholder">
         </div>
-        <div style=" display: flex; justify-content: center; flex-direction: column;"class="col-md-6 text-right">
-          <h1 class="slogan font-weight-bold display-4 rounded" >Something</h1>
-          <p class="display-5"> Smaller text smaller text</p>
-          <p class="display-5">  text smaller text smaller text</p>
-          <p class="display-5">  text smaller text smaller text</p>
+        <div class="feature-textbox col-md-6">
+          <h1 class="font-weight-bold display-4 rounded" >Something</h1>
+          <p class="display-5"> Smaller text smaller text smaller text smaller text smaller text smaller text</p>
         </div>
       </div>
 
       <!--Feature row 2, on mobile and small devices it should be switched-->
-      <div style=" display: flex; justify-content: center; flex-direction: row;" class="row py-4 switch-container"> 
-        <div style=" display: flex; justify-content: center; flex-direction: column;"class="col-md-6 text-left switch-text">
+      <div  class="feature-row row py-4 switch-container"> 
+        <div class="feature-textbox feature-left-text col-md-6  switch-text">
           <h1 class=" font-weight-bold display-4 rounded" >Creative</h1>
           <p class="display-5"> Smaller text smaller text</p>
           <p class="display-5">  text smaller text smaller text</p>
           <p class="display-5">  text smaller text smaller text</p>
         </div>
-        <div style=" display: flex; justify-content: center; flex-direction: column;" class="col-md-6 switch-art">
-          <img style="height: 70%; width: 90%;" class="art img rounded-lg"  src="img/gradient.png"  alt="Art placeholder">
+        <div class="feature-artbox col-md-6 switch-art">
+          <img class="feature-art img rounded-lg"  src="img/gradient.png"  alt="Art placeholder">
         </div>
       </div>
 
       <!--Feature row 3-->
-      <div style=" display: flex; justify-content: center; flex-direction: row;" class="row py-4"> 
-        <div style=" display: flex; justify-content: center; flex-direction: column;" class="col-md-6">
-          <img style="height: 70%; width: 90%;" class="art img rounded-lg"  src="img/gradient.png"  alt="Art placeholder">
+      <div class="feature-row row py-4"> 
+        <div class="feature-artbox col-md-6">
+          <img class="feature-art img rounded-lg"  src="img/gradient.png"  alt="Art placeholder">
         </div>
-        <div style=" display: flex; justify-content: center; flex-direction: column;"class="col-md-6 text-right">
-          <h1 class="slogan font-weight-bold display-4 rounded" >Maybe</h1>
+        <div class="feature-textbox col-md-6">
+          <h1 class="font-weight-bold display-4 rounded" >Maybe</h1>
           <p class="display-5"> Smaller text smaller text</p>
           <p class="display-5">  text smaller text smaller text</p>
-          <p class="display-5">  text smaller text smaller text</p>
+          <p class="display-5">  text smaller text </p>
         </div>
       </div>
 
@@ -168,84 +159,57 @@
   <section class="page-section bg-white text-dark mb-0" id="about">
     <div class="container d-flex flex-column">
       <div class="row">
-        <!-- 3 colums for the guys's pictures-->
+        <!-- Team pictures and text, I commented ithe linkedin logo and email icon just in case-->
+        <!-- px-Number represents padding on the X diagonal, in case you want to have more space between the colums just increase the number -->
         <div class="col text-center pb-4 pt-4">
           <img class="img" src="img/team/george.png"  alt="George profile pic">
           <div class="team-main-names text-center font-weight-bold pt-3 px-2.5 lg-3 rounded ">Georgios Chatziioannou</div>
           <div class="text-center font-bold py-2 px-2.5 lg-3 rounded ">Product Owner</div>
+          <p class="px-3">Text text text text text text text text text text text text text text text text text text text text text text</p>
 
-          <a class="reference-icons px-1" href="https://www.linkedin.com/in/g-chaji/" target="_blank">
+          <!-- <a class="reference-icons px-1" href="https://www.linkedin.com/in/g-chaji/" target="_blank">
             <img class="linkedin-logo "  src="img/team/linkedin_logo.png"  alt="George on Linkedin">
           </a>
           <a class="reference-icons px-1" href="mailto:georgios.chatziioannou@altran.com" target="_blank">
             <i style="font-size:50px;vertical-align:middle;color:#343a40;" class="linkedin-logo far fa-envelope"></i>
-          </a>
+          </a> -->
         </div>
 
         <div class="col text-center pb-4 pt-4">
           <img class="img" src="img/team/dimitri.png"  alt="Dimitri profile pic">
           <div class="team-main-names text-center font-weight-bold pt-3 px-2.5 lg-3 rounded ">Dimitrios Vogiatzis</div>
           <div class="text-center font-bold py-2 px-2.5 lg-3 rounded ">Communications Engineer</div>
-          <a class="reference-icons px-1" href="https://www.linkedin.com/in/dimitrios-vogiatzis-447b32108/" target="_blank">
-            <img class="linkedin-logo "  src="img/team/linkedin_logo.png"  alt="Dimitrios on Linkedin">
-          </a>
-          <a class="reference-icons px-1" href="mailto:dimitrios.vogiatzis@altran.com" target="_blank">
-            <i style="font-size:50px;vertical-align:middle;color:#343a40;" class="linkedin-logo far fa-envelope"></i>
-          </a>
+          <p class="px-3">Text text text text text text text text text text text text text text text text text text text text text text</p>
         </div>
         <div class="col text-center pb-4 pt-4">
           <img class="img" src="img/team/philippo.png"  alt="Philippo profile pic">
           <div class="team-main-names text-center font-weight-bold pt-3 px-2.5 lg-3 rounded ">Philippos Barabas</div>
           <div class="text-center font-bold py-2 px-2.5 lg-3 rounded ">Blockchain Developer</div>
-          <a class="reference-icons px-1" href="https://www.linkedin.com/in/philipposbarabas/" target="_blank">
-            <img class="linkedin-logo "  src="img/team/linkedin_logo.png"  alt="Philippos on Linkedin">
-          </a>
-          <a class="reference-icons px-1" href="mailto:philippos.barabas@altran.com" target="_blank">
-            <i style="font-size:50px;vertical-align:middle;color:#343a40;" class="linkedin-logo far fa-envelope"></i>
-          </a>
+          <p class="px-3">Text text text text text text text text text text text text text text text text text text text text text text</p>
         </div>
       </div>
 
     </div>
   </section>
 
-  <!-- <section class="py-2 pt-3 bg-primary text-white mb-0" id="SponsorDivider">
-    <div class="container">
-
-       About Section Heading 
-      <h2 class="page-section-divider text-center text-uppercase text-white">Sponsors</h2>
-
-    </div>
-  </section> -->
 
   <section class="bg-white text-dark mb-0"> <!--page-sectio-->
     <div class="container d-flex flex-column">
 
       <div class="row">
-        <!-- 2 colums for the sponsor pictures   !! I put extra padding at Martin's role to make the !! there is no px-2.5--> 
+        <!-- 2 colums for the sponsor pictures   !! You need more padding when only 2 are on the screen to make it look more even --> 
         <div class="col text-center pb-4 pt-4">
           <img class="img rounded-circle" src="img/team/martin.png"  alt="Martin profile pic">
-          <div class="team-sponsor-names text-center font-weight-bold pt-3 px-2.5 lg-3 rounded ">Martin Mühlmann</div>
+          <div class="team-sponsor-names text-center font-weight-bold pt-3 lg-3 rounded ">Martin Mühlmann</div>
           <div class="sponsor-roles text-center font-bold pb-1 px-5 lg-3 rounded ">Team Manager (CP15)</div>
-
-          <a class="reference-icons px-1" href="https://connect.altran.de/profile/martin-muhlmann/activity" target="_blank">
-            <img class="linkedin-logo "  src="img/team/linkedin_logo.png"  alt="Martin on Linkedin">
-          </a>
-          <a class="reference-icons px-1" href="mailto:martin.muehlmann@altran.com" target="_blank">
-            <i style="font-size:50px;vertical-align:middle;color:#343a40;" class="linkedin-logo far fa-envelope"></i>
-          </a>
+          <p class="px-5">Text text text text text text text text text text text text text text text text text text text text text text</p>
         </div>
 
         <div class="col text-center pb-4 pt-4">
           <img class="img rounded-circle" src="img/team/peter.jpg"  alt="Peter profile pic">
-          <div class="team-sponsor-names text-center font-weight-bold pt-3 px-2.5 lg-3 rounded ">Peter Fintl</div>
+          <div class="team-sponsor-names text-center font-weight-bold pt-3 lg-3 rounded ">Peter Fintl</div>
           <div class="sponsor-roles text-center font-bold  pb-1 px-5 lg-3 rounded ">Director Technology and Innovation, Communication</div>
-          <a class="reference-icons px-1" href="https://connect.altran.de/profile/peter-fintl/activity" target="_blank">
-            <img class="linkedin-logo "  src="img/team/linkedin_logo.png"  alt="Peter on Linkedin">
-          </a>
-          <a class="reference-icons px-1" href="mailto:Peter.Fintl@altran.com" target="_blank">
-            <i style="font-size:50px;vertical-align:middle;color:#343a40;" class="linkedin-logo far fa-envelope"></i>
-          </a>
+          <p class="px-5">Text text text text text text text text text text text text text text text text text text text text text text</p>
         </div>
       </div>
 
@@ -306,7 +270,7 @@
 
     </div>
   </section>
-
+  <!-- I commented out the social links and about section but we could add the thing you said: An Altran company -->
   <!-- Footer -->
   <footer class="footer text-center">
     <div class="container">
