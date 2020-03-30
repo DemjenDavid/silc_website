@@ -10198,3 +10198,19 @@ form .row:first-child .floating-label-form-group {
   from {opacity: 0;margin-top: -100px}
   to {opacity: 1;margin-top: 0px;}
 }
+
+/* Order switching of elements !! when the site is displayed on a small screen, the 
+elements get stacked on top of each other. This part makes sure to change the order from
+text-art to art-text */
+/* !! changing the flex direction can have an effect on the art */
+@media (max-width: 768px){
+  .switch-container {
+  flex-direction : column;  
+  } 
+  .switch-art {
+  order: 1;
+  }
+  .switch-text {
+  order: 2;
+  }
+}
